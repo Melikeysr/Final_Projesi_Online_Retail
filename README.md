@@ -59,7 +59,4 @@ Special thanks to **Miuul**, our instructors, and mentors for their guidance and
 
 ---
 
-## 📬 Connect with Us
-* **Melike Yaşar** | [LinkedIn](#) | [GitHub](#)
-* **İremnur İlhan** | [LinkedIn](#)
-* **Ezgi Göğebakan** | [LinkedIn](#)
+
